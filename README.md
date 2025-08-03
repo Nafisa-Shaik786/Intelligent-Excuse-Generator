@@ -29,10 +29,6 @@ screenshot proof, dark mode, favorites, rankings, and emergency alert system via
 
 ## 🛠️ Setup
 
-1. **Clone the repo**  
-   ```bash
-   git clone https://github.com/AarushCh/Intelligent-Excuse-Generator
-   cd excuse-generator
 
 
 ## Install dependencies
@@ -221,7 +217,7 @@ Screenshot: html2image + Pillow
 
 ## **MIT License**
 
-Copyright (c) 2025 Ch Aarush Udbhav
+
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the “Software”), to deal
@@ -241,6 +237,4 @@ OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 OTHER DEALINGS IN THE SOFTWARE.
 
 
-## 🙏 Credits
 
-**Made by Ch Aarush Udbhav**
